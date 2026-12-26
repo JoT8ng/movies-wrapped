@@ -47,6 +47,10 @@ const Barchart = () => {
 	const [tv2023, setTv2023] = useState<WatchlistType[]>([])
 	const [movies2024, setMovies2024] = useState<WatchlistType[]>([])
 	const [tv2024, setTv2024] = useState<WatchlistType[]>([])
+	const [movies2026, setMovies2026] = useState<WatchlistType[]>([])
+	const [tv2026, setTv2026] = useState<WatchlistType[]>([])
+	const [movies2027, setMovies2027] = useState<WatchlistType[]>([])
+	const [tv2027, setTv2027] = useState<WatchlistType[]>([])
 
 	const token: string | null = middleware.getToken()
 	const userID: string | null = middleware.getUserID()
@@ -102,6 +106,18 @@ const Barchart = () => {
 		const tv2025 = userWatchlistData.filter(item => item.media_type === 'tv' && new Date(item.date_watched).getFullYear() === 2025)
 		setMovies2025(m2025)
 		setTv2025(tv2025)
+
+		// Filter by year 2026
+		const m2026 = userWatchlistData.filter(item => item.media_type === 'movie' && new Date(item.date_watched).getFullYear() === 2026)
+		const tv2026 = userWatchlistData.filter(item => item.media_type === 'tv' && new Date(item.date_watched).getFullYear() === 2026)
+		setMovies2026(m2026)
+		setTv2026(tv2026)
+
+		// Filter by year 2027
+		const m2027 = userWatchlistData.filter(item => item.media_type === 'movie' && new Date(item.date_watched).getFullYear() === 2027)
+		const tv2027 = userWatchlistData.filter(item => item.media_type === 'tv' && new Date(item.date_watched).getFullYear() === 2027)
+		setMovies2027(m2027)
+		setTv2027(tv2027)
 	}, [userWatchlistData])
 
 	const movieLength = [
@@ -111,6 +127,8 @@ const Barchart = () => {
 		movies2023.length,
 		movies2024.length,
 		movies2025.length,
+		movies2026.length,
+		movies2027.length
 	]
 
 	const tvLength = [
@@ -120,10 +138,12 @@ const Barchart = () => {
 		tv2023.length,
 		tv2024.length,
 		tv2025.length,
+		tv2026.length,
+		tv2027.length
 	]
 
 	const newChartData = {
-		labels: ['2020', '2021', '2022', '2023', '2024', '2025'],
+		labels: ['2020', '2021', '2022', '2023', '2024', '2025', '2026', '2027'],
 		datasets: [
 			{
 				label: 'Movies',
