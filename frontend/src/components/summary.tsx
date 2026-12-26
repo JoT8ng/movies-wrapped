@@ -39,7 +39,7 @@ const Summary = () => {
 	const [userWatchlistData, setUserWatchlistData] = useState<WatchlistType[]>([])
 	const [moviesData, setMoviesData] = useState<WatchlistType[]>([])
 	const [tvData, setTvData] = useState<WatchlistType[]>([])
-	const [selectedYear, setSelectedYear] = useState<number>(2024)
+	const [selectedYear, setSelectedYear] = useState<number>(2027)
 	const [moviesYear, setMoviesYear] = useState<WatchlistType[]>([])
 	const [tvYear, setTvYear] = useState<WatchlistType[]>([])
 	const [movieLength, setMovieLength] = useState<number>(0)

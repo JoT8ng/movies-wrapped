@@ -8,7 +8,7 @@ import watchlistService from '../services/watchlistService'
 import { WatchlistType } from '../types/watchlist'
 import Modal from '../components/modal'
 
-const YEAR: number[] = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+const YEAR: number[] = [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027]
 
 const WatchlistPage = () => {
 	const [errorMessage, setErrorMessage] = useState<string | null>(null)
@@ -17,7 +17,7 @@ const WatchlistPage = () => {
 	const [trending, setTrending] = useState<boolean>(true)
 	const [modal, setModal] = useState<boolean>(false)
 	const [modalData, setModalData] = useState<WatchlistType | null>(null)
-	const [selectedYear, setSelectedYear] = useState<number>(2024)
+	const [selectedYear, setSelectedYear] = useState<number>(2027)
 	const [moviesYear, setMoviesYear] = useState<WatchlistType[]>([])
 	const [tvYear, setTvYear] = useState<WatchlistType[]>([])
 
