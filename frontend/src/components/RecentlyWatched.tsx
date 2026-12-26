@@ -16,7 +16,7 @@ const RecentlyWatched = () => {
 	const [trending, setTrending] = useState<boolean>(true)
 	const [modal, setModal] = useState<boolean>(false)
 	const [modalData, setModalData] = useState<WatchlistType | null>(null)
-	const [selectedYear, setSelectedYear] = useState<number>(2024)
+	const [selectedYear, setSelectedYear] = useState<number>(2027)
 	const [moviesYear, setMoviesYear] = useState<WatchlistType[]>([])
 	const [tvYear, setTvYear] = useState<WatchlistType[]>([])
 
